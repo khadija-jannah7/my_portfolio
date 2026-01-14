@@ -432,3 +432,32 @@ nav .yellow{
 .c2{ top:45%; left:20%; }
 .c3{ top:40%; right:18%; }
 .c4{ bottom:25%; right:25%; }
+/* SOCIAL LINKS */
+
+.social-links{
+  margin-top:22px;
+  display:flex;
+  gap:18px;
+}
+
+.social-links a{
+  width:52px;
+  height:52px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.35);
+  transition:.3s ease;
+}
+
+.social-links a:hover{
+  transform:translateY(-5px) scale(1.05);
+  box-shadow:0 0 20px rgba(245,200,76,0.9);
+}
+
+.social-links img{
+  width:26px;
+  height:26px;
+}
